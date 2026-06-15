@@ -1,0 +1,46 @@
+{
+    "editor.fontSize": 16,
+    "workbench.editor.enablePreview": false,
+    "timeline.excludeSources": [
+        "git-history"
+    ],
+    "editor.stickyScroll.enabled": false,
+    "editor.mouseWheelZoom": true,
+    "[typescript]": {},
+    "js/ts.implicitProjectConfig.checkJs": true,
+    "vue-helper.alias": {
+        "@": "src"
+    },
+    "vue-helper.componentPrefix": {
+        "alias": "@",
+        "path": "src"
+    },
+    "editor.fontFamily": "JetBrains Mono,Consolas, 'Courier New', monospace",
+    "editor.fontLigatures": false,
+    "editor.fontVariations": false,
+    "editor.fontWeight": "normal",
+    "workbench.colorTheme": "JetBrains Darcula Theme",
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "settingsSync.ignoredExtensions": [],
+    "settingsSync.ignoredSettings": [],
+    "[vue]": {
+        "editor.defaultFormatter": "Vue.volar"
+    },
+    "claudeCode.preferredLocation": "panel",
+    "cloudcode.beta.forceOobLogin": true,
+    // "http.proxy": "http://127.0.0.1:7890",
+    // "http.proxySupport": "override",
+    "diffEditor.codeLens": true,
+    "chat.disableAIFeatures": true,
+    "liveServer.settings.AdvanceCustomBrowserCmdLine": "",
+    "syncSettings.resources": [
+        "extensions",
+        "keybindings",
+        "settings",
+        "snippets",
+        "tasks",
+        "uiState"
+    ],
+    "syncSettings.keybindingsPerPlatform": true
+}

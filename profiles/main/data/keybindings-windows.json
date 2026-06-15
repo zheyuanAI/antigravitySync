@@ -1,0 +1,76 @@
+// 将键绑定放在此文件中以覆盖默认值
+[{ "key": "ctrl+alt+left","command": "workbench.action.navigateBack","when": "canNavigateBack" },
+{
+    "key": "ctrl+alt+right",
+    "command": "workbench.action.navigateForward",
+    "when": "canNavigateForward"
+},
+{
+    "key": "ctrl+alt+left",
+    "command": "-workbench.action.moveEditorToPreviousGroup"
+},
+{
+    "key": "alt+left",
+    "command": "-workbench.action.navigateBack",
+    "when": "canNavigateBack"
+},
+{
+    "key": "ctrl+alt+right",
+    "command": "-workbench.action.moveEditorToNextGroup"
+},
+{
+    "key": "alt+right",
+    "command": "-workbench.action.navigateForward",
+    "when": "canNavigateForward"
+},
+{
+    "key": "ctrl+d",
+    "command": "-editor.action.addSelectionToNextFindMatch",
+    "when": "editorFocus"
+},
+{
+    "key": "shift+alt+down",
+    "command": "-notebook.cell.copyDown",
+    "when": "notebookEditorFocused && !inputFocus"
+},
+{
+    "key": "ctrl+d",
+    "command": "editor.action.copyLinesDownAction",
+    "when": "editorTextFocus && !editorReadonly"
+},
+{
+    "key": "shift+alt+down",
+    "command": "-editor.action.copyLinesDownAction",
+    "when": "editorTextFocus && !editorReadonly"
+},
+{
+    "key": "shift+alt+numpad_subtract",
+    "command": "workbench.action.tasks.runTask",
+    "when": "taskCommandsRegistered && !terminalFocus"
+},
+{
+    "key": "ctrl ctrl",
+    "command": "-workbench.action.tasks.runTask",
+    "when": "taskCommandsRegistered && !terminalFocus"
+},
+{
+    "key": "ctrl+alt+i",
+    "command": "workbench.panel.chatEditing",
+    "when": "workbench.panel.chat.view.edits.active"
+},
+{
+    "key": "ctrl+shift+i",
+    "command": "-workbench.panel.chatEditing",
+    "when": "workbench.panel.chat.view.edits.active"
+},
+{
+    "key": "ctrl+alt+down",
+    "command": "geminicodeassist.generateCode",
+    "when": "authLoggedIn && config.geminicodeassist.enable && editorTextFocus && !inGeminiDiffView && !isInDiffEditor && !nextEditSessionAvailable"
+},
+{
+    "key": "ctrl+enter",
+    "command": "-geminicodeassist.generateCode",
+    "when": "authLoggedIn && config.geminicodeassist.enable && editorTextFocus && !inGeminiDiffView && !isInDiffEditor && !nextEditSessionAvailable"
+}
+]
